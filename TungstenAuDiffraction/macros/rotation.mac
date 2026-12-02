@@ -1,0 +1,6 @@
+# Sample rotation about +Y, relative to the 59.318847 keV Au(111) setting.
+# Each angle starts a new exposure. --events overrides this number.
+/xrd/scan/events 1000000
+# Start, end and step in degrees.
+/xrd/scan/range -0.5 0.5 0.025
+# To append an individual exposure, use /xrd/scan/angle DEG.

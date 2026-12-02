@@ -1,0 +1,4 @@
+* text=auto
+*.py text eol=lf
+*.pyw text eol=lf
+*.mac text eol=lf

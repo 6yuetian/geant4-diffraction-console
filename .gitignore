@@ -1,0 +1,17 @@
+/**/build/
+/**/build-win/
+/**/results/
+/console/paths.json
+/console/physics-settings/
+__pycache__/
+*.py[cod]
+*.dat
+*.log
+*.opju
+*.opj
+*.stl
+*.exe
+*.dll
+*.lib
+*.pdb
+*.lnk

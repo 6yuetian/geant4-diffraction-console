@@ -1,0 +1,9 @@
+{
+  "project_root": "..",
+  "geant4_home": "C:/Geant4-11.4",
+  "default_results": "../results",
+  "origin_results": "../results/origin",
+  "required_datasets": ["G4ENSDFSTATE3.0", "G4EMLOW8.8", "G4PII1.3"],
+  "qt_bin": null,
+  "qt_plugins": null
+}
